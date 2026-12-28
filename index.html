@@ -1,0 +1,86 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brain</title><meta name="description" content="Brain pessoal: organização, estudos, treino e central do dia."><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>"><style>
+:root{color-scheme:dark;--bg:#0b0d10;--card:#151a20;--line:#28313c;--txt:#f2f5f8;--mut:#a7b3c0;--acc:#ffd60a;--ok:#37d67a}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}a{color:inherit}header{position:sticky;top:0;background:#0b0d10ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}.wrap{max-width:980px;margin:auto;padding:16px}nav{display:flex;gap:8px;overflow:auto;padding:10px 16px}nav a{white-space:nowrap;text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:999px;min-height:44px;display:flex;align-items:center}nav a.on{background:var(--acc);color:#111;border-color:var(--acc);font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.card a{text-decoration:none}.mut{color:var(--mut)}label.item{display:flex;gap:12px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:14px;margin:8px 0;background:var(--card);min-height:52px;cursor:pointer}input[type=checkbox]{width:24px;height:24px;accent-color:var(--ok)}button,input,select{font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line);background:#10151b;color:var(--txt);min-height:44px}button{background:var(--acc);color:#111;font-weight:700;border:0;cursor:pointer}.bar{height:12px;background:#222b35;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}section{display:none}section.on{display:block}h1{font-size:32px;margin:8px 0}h2{margin-top:28px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}@media(max-width:600px){h1{font-size:26px}.wrap{padding:12px}}
+</style></head><body>
+<header><nav id="nav" aria-label="Páginas do Brain">
+<a href="#brain">🧠 Brain</a><a href="#hoje">✅ Hoje</a><a href="#semana">🗓️ Semana</a><a href="#organization">📝 Organization</a><a href="#studies">🖥️ Studies</a><a href="#workout">🦾 Workout</a><a href="#metas">🎯 Metas 2027</a>
+</nav></header>
+<main class="wrap">
+<section id="brain"><h1>🧠 Brain</h1><p class="mut">Foco, concentração, calma, respiração e organização.</p>
+<div class="card"><strong id="todayLabel"></strong><p class="mut" id="todaySummary"></p><div class="bar"><i id="todayBar" style="width:0%"></i></div><p><a href="#hoje">Abrir a Central do dia →</a></p></div>
+<h2>Páginas</h2><div class="grid">
+<div class="card"><a href="#organization"><h3>📝 Organization</h3><p class="mut">Rotina, tarefas e anotações</p></a></div>
+<div class="card"><a href="#studies"><h3>🖥️ Studies</h3><p class="mut">Faculdade, cursos e certificados</p></a></div>
+<div class="card"><a href="#workout"><h3>🦾 Workout</h3><p class="mut">Treino ABCD e musculação</p></a></div>
+<div class="card"><a href="#metas"><h3>🎯 Metas 2027</h3><p class="mut">Meta + Prazo + Plano + Ações</p></a></div>
+</div>
+<h2>Conta</h2><div class="card" id="authBox"><p class="mut" id="authStatus">Verificando login…</p><div class="row"><input id="email" type="email" placeholder="E-mail" autocomplete="email"><input id="pass" type="password" placeholder="Senha" autocomplete="current-password"><button id="loginBtn">Entrar</button><button id="logoutBtn" hidden>Sair</button></div><p class="mut">Mesma conta dos outros sites. Marcações salvam neste aparelho e sincronizam quando a tabela do Brain estiver ativa no Supabase.</p><p class="mut" id="syncStatus" aria-live="polite"></p></div>
+</section>
+
+<section id="hoje"><h1>✅ Hoje</h1><p class="mut" id="hojeData"></p><div class="bar"><i id="hojeBar" style="width:0%"></i></div><p id="hojeCount" class="mut"></p><div id="checklist"></div>
+<h2>Treino do dia</h2><div class="row" id="treinoBtns"></div><p class="mut" id="treinoDesc"></p></section>
+
+<section id="semana"><h1>🗓️ Semana</h1><div id="week"></div></section>
+
+<section id="organization"><h1>📝 Organization</h1><h2>Rotina diária</h2><div id="rotina"></div>
+<h2>Anotações</h2><div class="grid"><div class="card"><h3>Bíblia</h3><p class="mut">Fazer o devocional diariamente</p></div><div class="card"><h3>Power BI</h3><p class="mut">Estudar Power BI diariamente</p></div><div class="card"><h3>Inglês</h3><p class="mut">Estudar Inglês diariamente</p></div></div>
+<h2>Cronograma de tarefas</h2><div class="grid"><div class="card"><h3>Not started</h3><p class="mut">Sem cartões</p></div><div class="card"><h3>In progress</h3><p class="mut">Sem cartões</p></div><div class="card"><h3>Done</h3><p class="mut">Sem cartões</p></div></div></section>
+
+<section id="studies"><h1>🖥️ Studies</h1><p class="mut">Foco, concentração, calma, respiração e organização.</p>
+<h2>Antes de estudar</h2><div id="ritual"></div>
+<div class="grid"><div class="card"><h3>👨‍🎓 Faculdade</h3><p class="mut">Administração online a partir do primeiro salário, em paralelo.</p></div><div class="card"><h3>👨‍💻 Cursos</h3><p class="mut">Um tema por vez, em ciclos.</p></div><div class="card"><h3>🎖️ Certificados</h3><p class="mut">CPA e C-Pro R aprovadas; baixar certificado definitivo.</p></div></div>
+<h2>Boas práticas</h2><ul><li>Revisar conteúdo e reler anotações</li><li>Focar no prioritário</li><li>Criar técnicas de memorização</li><li>Hidratar-se, afastar o celular, limpar a mesa e alongar</li></ul></section>
+
+<section id="workout"><h1>🦾 Workout</h1><h2>Divisão ABCD</h2><div class="grid" id="abcd"></div>
+<h2>Lembretes</h2><ul><li>Dormir 8 horas por noite</li><li>Progressão de carga</li><li>Descanso entre séries de cerca de 2 minutos</li><li>Alongar antes de iniciar</li></ul></section>
+
+<section id="metas"><h1>🎯 Metas 2027</h1><div id="goals"></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL='https://lbwxibgzmpffklmifjxy.supabase.co';
+const SUPABASE_KEY='sb_publishable_HnpBMW_0m0K70AQ7NN3zjQ_BMHfYTRd';
+const sb=window.supabase?supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
+const ITEMS=[['orar','Orar'],['cama','Arrumar a cama'],['trabalhar','Ir trabalhar'],['treinar','Ir treinar'],['biblia','Bíblia — devocional'],['powerbi','Power BI'],['ingles','Inglês'],['estudar','Ir estudar'],['organizar','Se organizar'],['dormir','Orar e dormir 8h']];
+const TREINOS={A:'ABS, Peito e Tríceps',B:'ABS e Perna Completa',C:'ABS, Costas e Bíceps',D:'ABS, Ombro e Antebraço',Descanso:'Descanso / leve'};
+const GOALS=[
+['Entrar na EQI e performar','11/01/2027 em diante','Aprender a operação, buscar clientes melhores e ticket maior.','Apresentar certificado, adaptar rotina, prospectar com constância'],
+['Mini-reserva, dívidas e reserva','2027','Mini-reserva → quitar dívidas no feirão → reserva de 3–6 meses → morar sozinho.','Guardar 50% do salário, negociar só em canais oficiais'],
+['Administração EAD + Inglês','A partir do primeiro salário, em paralelo','Aproveitar disciplinas, confirmar prazo por escrito e estudar inglês todo dia.','Históricos, matrícula com aproveitamento, rotina diária'],
+['Saúde e físico','2027','Musculação, condicionamento, flexibilidade, postura e exames preventivos, conforme tempo e dinheiro.','Treino após o trabalho, marmitas, sono protegido'],
+['Renda extra online','Estudo primeiro em 2027','Estudar possibilidades, testar pequeno e medir antes de comprometer tempo.','Escolher área, teste de baixo risco, medir resultado']];
+let user=null;
+const today=()=>new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'});
+const key=d=>'brain:'+(user?user.id:'local')+':'+d;
+const load=d=>JSON.parse(localStorage.getItem(key(d))||'{"done":{},"treino":""}');
+const save=(d,v)=>{localStorage.setItem(key(d),JSON.stringify(v));sync(d,v)};
+async function sync(d,v){const el=document.getElementById('syncStatus');if(!sb||!user){el.textContent='Salvo neste aparelho.';return}try{const{error}=await sb.from('brain_days').upsert({user_id:user.id,day:d,data:v},{onConflict:'user_id,day'});el.textContent=error?'Salvo neste aparelho. Sincronização pendente da tabela brain_days.':'Salvo e sincronizado.'}catch(e){el.textContent='Salvo neste aparelho.'}}
+async function pull(){if(!sb||!user)return;try{const{data}=await sb.from('brain_days').select('day,data');(data||[]).forEach(r=>localStorage.setItem(key(r.day),JSON.stringify(r.data)))}catch(e){}render()}
+function fmt(d){return new Date(d+'T12:00:00').toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'long'})}
+function render(){
+ const d=today(),v=load(d),done=ITEMS.filter(([id])=>v.done[id]).length;
+ document.getElementById('todayLabel').textContent=fmt(d);
+ document.getElementById('todaySummary').textContent=done+' de '+ITEMS.length+' feitos hoje'+(v.treino?' · Treino '+v.treino:'');
+ document.getElementById('todayBar').style.width=(done/ITEMS.length*100)+'%';
+ document.getElementById('hojeData').textContent=fmt(d);
+ document.getElementById('hojeBar').style.width=(done/ITEMS.length*100)+'%';
+ document.getElementById('hojeCount').textContent=done+' de '+ITEMS.length+' feitos';
+ document.getElementById('checklist').innerHTML=ITEMS.map(([id,label])=>`<label class="item"><input type="checkbox" data-id="${id}" ${v.done[id]?'checked':''}><span>${label}</span></label>`).join('');
+ document.querySelectorAll('#checklist input').forEach(c=>c.onchange=()=>{const v=load(d);v.done[c.dataset.id]=c.checked;save(d,v);render()});
+ document.getElementById('treinoBtns').innerHTML=Object.keys(TREINOS).map(t=>`<button data-t="${t}" style="${v.treino===t?'outline:3px solid #37d67a':''}">${t}</button>`).join('');
+ document.querySelectorAll('#treinoBtns button').forEach(b=>b.onclick=()=>{const v=load(d);v.treino=b.dataset.t;save(d,v);render()});
+ document.getElementById('treinoDesc').textContent=v.treino?TREINOS[v.treino]:'Escolha o treino de hoje.';
+ const days=[];const base=new Date(d+'T12:00:00');const dow=(base.getDay()+6)%7;
+ for(let i=0;i<7;i++){const dt=new Date(base);dt.setDate(base.getDate()-dow+i);const ds=dt.toLocaleDateString('en-CA');const vv=load(ds);const dd=ITEMS.filter(([id])=>vv.done[id]).length;days.push(`<div class="card" style="margin:8px 0"><strong>${fmt(ds)}${ds===d?' · Hoje':''}</strong><p class="mut">${dd} de ${ITEMS.length}${vv.treino?' · Treino '+vv.treino:''}</p><div class="bar"><i style="width:${dd/ITEMS.length*100}%"></i></div></div>`)}
+ document.getElementById('week').innerHTML=days.join('');
+}
+document.getElementById('rotina').innerHTML=ITEMS.map(([,l])=>`<div class="card" style="margin:8px 0">${l}</div>`).join('');
+document.getElementById('ritual').innerHTML=['Separar garrafa de 1L e beber pelo menos 3x ao dia','Colocar playlist de estudos','Celular longe, notificações desligadas','Limpar mesa/local de estudo','Alongar antes de iniciar'].map(x=>`<div class="card" style="margin:8px 0">${x}</div>`).join('');
+document.getElementById('abcd').innerHTML=Object.entries(TREINOS).slice(0,4).map(([k,v])=>`<div class="card"><h3>Treino ${k}</h3><p class="mut">${v}</p></div>`).join('');
+document.getElementById('goals').innerHTML=GOALS.map(g=>`<div class="card" style="margin:12px 0"><h3>${g[0]}</h3><p><strong>Meta:</strong> ${g[0]}</p><p><strong>Prazo:</strong> ${g[1]}</p><p><strong>Plano:</strong> ${g[2]}</p><p><strong>Ações:</strong> ${g[3]}</p></div>`).join('');
+function route(){const h=(location.hash||'#brain').slice(1);document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===h));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));window.scrollTo(0,0)}
+addEventListener('hashchange',route);
+async function auth(){if(!sb){document.getElementById('authStatus').textContent='Login indisponível offline; uso local ativo.';render();return}const{data}=await sb.auth.getSession();user=data.session?.user||null;document.getElementById('authStatus').textContent=user?'Logado como '+user.email:'Não logado. Entre com a mesma conta dos outros sites.';document.getElementById('logoutBtn').hidden=!user;await pull();render()}
+document.getElementById('loginBtn').onclick=async()=>{const{error}=await sb.auth.signInWithPassword({email:email.value,password:pass.value});document.getElementById('authStatus').textContent=error?'Não foi possível entrar. Confira e-mail e senha.':'Entrando…';if(!error)auth()};
+document.getElementById('logoutBtn').onclick=async()=>{await sb.auth.signOut();user=null;auth()};
+route();render();auth();
+</script></body></html>
